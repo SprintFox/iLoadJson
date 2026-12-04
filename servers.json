@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "iloader Server",
+      "address": "https://iloader.app"
+    }
+  ]
+}
